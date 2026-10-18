@@ -26,7 +26,7 @@ Instead of traditional "area-first" solar tools that assume the user wants to bl
 
 ## 🛠️ Technology Stack
 
-- **Frontend**: React 18, Vite, Tailwind CSS, Lucide Icons, Recharts, Turf.js, Leaflet / Mapbox, Canvas Confetti.
+- **Frontend**: React 18, Vite, Tailwind CSS, Lucide Icons, Recharts, Turf.js, Leaflet (Esri World Imagery), Canvas Confetti.
 - **Backend**: Node.js, Express.js, MongoDB Atlas (with automated resilient in-memory fallback), Mongoose, Helmet, Express-Rate-Limit.
 - **AI Layer**: Isolated service supporting Google Gemini API with smart context-aware solar advisor fallback.
 

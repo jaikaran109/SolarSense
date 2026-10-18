@@ -108,7 +108,7 @@ export default function Footer({ onNavigate }) {
           </p>
           <div className="flex items-center gap-2">
             <span>Powered by</span>
-            <span className="font-semibold text-emerald-400">Mapbox + Turf.js + Gemini AI</span>
+            <span className="font-semibold text-emerald-400">Leaflet (Esri World Imagery) + Turf.js + Gemini AI</span>
           </div>
         </div>
       </div>

@@ -21,8 +21,6 @@ services:
       #   sync: false # set in dashboard: MongoDB Atlas connection string
       # - key: GEMINI_API_KEY
       #   sync: false
-      # - key: VITE_MAPBOX_TOKEN
-      #   sync: false
 
   # ── Option B: split deploy (uncomment to use instead of Option A) ──
   # Backend API as Web Service + frontend as Static Site.
@@ -60,5 +58,3 @@ services:
   #   envVars:
   #     - key: VITE_API_URL
   #       value: https://solarsense-api.onrender.com
-  #     # - key: VITE_MAPBOX_TOKEN
-  #     #   sync: false

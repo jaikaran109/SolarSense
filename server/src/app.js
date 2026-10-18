@@ -26,10 +26,10 @@ app.use(
     contentSecurityPolicy: {
       directives: {
         defaultSrc: ["'self'"],
-        scriptSrc: ["'self'", "'unsafe-inline'", "'unsafe-eval'", 'https://api.mapbox.com', 'https://cdn.jsdelivr.net'],
-        styleSrc: ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com', 'https://api.mapbox.com', 'https://unpkg.com'],
-        imgSrc: ["'self'", 'data:', 'blob:', 'https:', 'http:'],
-        connectSrc: ["'self'", 'https:', 'http://localhost:5000', 'http://localhost:5173', 'https://generativelanguage.googleapis.com', 'https://api.mapbox.com', 'https://*.tile.openstreetmap.org'],
+        scriptSrc: ["'self'", "'unsafe-inline'", "'unsafe-eval'", 'https://cdn.jsdelivr.net'],
+        styleSrc: ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com', 'https://unpkg.com'],
+        imgSrc: ["'self'", 'data:', 'blob:', 'https:', 'http:', 'https://*.google.com', 'https://*.googleapis.com'],
+        connectSrc: ["'self'", 'https:', 'http://localhost:5000', 'http://localhost:5173', 'https://generativelanguage.googleapis.com', 'https://*.arcgisonline.com', 'https://server.arcgisonline.com', 'https://services.arcgisonline.com', 'https://*.tile.openstreetmap.org', 'https://*.google.com', 'https://*.googleapis.com', 'https://photon.komoot.io'],
         fontSrc: ["'self'", 'https://fonts.gstatic.com', 'data:'],
         objectSrc: ["'none'"],
         frameAncestors: ["'none'"]
