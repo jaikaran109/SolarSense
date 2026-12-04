@@ -5,7 +5,7 @@
 The project currently supports the latest `main` branch and actively maintained changes in this repository.
 
 ## Reporting a Vulnerability
-
+ 
 If you discover a security vulnerability, please do not open a public issue.
 
 Instead, report it privately by contacting the repository maintainer through GitHub Security Advisories or by emailing the project owner directly if that channel is available.
